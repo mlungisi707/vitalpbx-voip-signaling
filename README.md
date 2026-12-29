@@ -93,9 +93,9 @@ Both softphones use the PBX address `192.168.18.142` as the server, the extensio
 ---
 
 ## 05 · 📸 Evidence
-![Evidence](https://img.shields.io/badge/SCREENSHOTS%20IN%20ORDER-BE123C?style=for-the-badge&labelColor=4C0519)
+![Evidence](https://img.shields.io/badge/PICTURES%20IN%20ORDER-BE123C?style=for-the-badge&labelColor=4C0519)
 
-The screenshots follow the lab in order: the server, the two registered extensions, the call test, and the packet capture. All image files are in the `images/` folder.
+The pictures follow the lab in order: the server, the two registered extensions, the call test, and the packet capture. All image files are in the `images/` folder.
 
 ### Server and environment
 
