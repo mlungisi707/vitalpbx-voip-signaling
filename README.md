@@ -1,13 +1,13 @@
 <div align="center">
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=0:F97316,100:BE185D&height=200&section=header&text=VitalPBX%20VoIP%20Signaling&fontSize=44&fontColor=ffffff&desc=Debian%2012%20PBX%20%7C%20Two%20SIP%20Extensions%20%7C%20Wireshark%20Proof&descSize=18&descAlignY=65)
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:BE123C,50:881337,100:4C0519&height=200&section=header&text=VitalPBX%20VoIP%20Signaling&fontSize=44&fontColor=ffffff&desc=Debian%2012%20PBX%20%7C%20Two%20SIP%20Extensions%20%7C%20Wireshark%20Proof&descSize=18&descAlignY=65)
 
-![VitalPBX](https://img.shields.io/badge/VITALPBX-4.5.4-F97316?style=for-the-badge)
-![Asterisk](https://img.shields.io/badge/ASTERISK-20.21.0-BE185D?style=for-the-badge)
-![Debian](https://img.shields.io/badge/DEBIAN-12%20BOOKWORM-9D174D?style=for-the-badge&logo=debian&logoColor=white)
-![VirtualBox](https://img.shields.io/badge/VIRTUALBOX-BRIDGED-9A3412?style=for-the-badge&logo=virtualbox&logoColor=white)
-![SIP](https://img.shields.io/badge/SIP-PJSIP%20UDP%205060-EA580C?style=for-the-badge)
-![Wireshark](https://img.shields.io/badge/EVIDENCE-SIP%20%2B%20RTP%20CAPTURE-831843?style=for-the-badge&logo=wireshark&logoColor=white)
+![VitalPBX](https://img.shields.io/badge/VITALPBX-4.5.4-BE123C?style=for-the-badge&labelColor=4C0519)
+![Asterisk](https://img.shields.io/badge/ASTERISK-20.21.0-9F1239?style=for-the-badge&labelColor=4C0519)
+![Debian](https://img.shields.io/badge/DEBIAN-12%20BOOKWORM-881337?style=for-the-badge&labelColor=4C0519&logo=debian&logoColor=white)
+![VirtualBox](https://img.shields.io/badge/VIRTUALBOX-BRIDGED-BE123C?style=for-the-badge&labelColor=4C0519&logo=virtualbox&logoColor=white)
+![SIP](https://img.shields.io/badge/SIP-PJSIP%20UDP%205060-9F1239?style=for-the-badge&labelColor=4C0519)
+![Wireshark](https://img.shields.io/badge/EVIDENCE-SIP%20%2B%20RTP%20CAPTURE-881337?style=for-the-badge&labelColor=4C0519&logo=wireshark&logoColor=white)
 
 **A two-extension PBX built from nothing and proven with a real call and a packet capture.** Each result points to a screenshot, and the problems that came up are written down with their fixes.
 
@@ -16,7 +16,7 @@
 ---
 
 ## 01 · 🎯 Lab objective
-![Lab objective](https://img.shields.io/badge/LAB%20OBJECTIVE-F97316?style=for-the-badge)
+![Lab objective](https://img.shields.io/badge/LAB%20OBJECTIVE-BE123C?style=for-the-badge&labelColor=4C0519)
 
 A PBX (Private Branch Exchange) is a phone system that connects extensions inside an organization and routes calls between them. VitalPBX is a PBX built on Asterisk, with a web interface for managing extensions, trunks, and call routing. Engineers use software PBXs like this because they replace expensive proprietary phone hardware and let you design, test, and troubleshoot call flows on ordinary servers.
 
@@ -25,7 +25,7 @@ The goal of this lab was to deploy VitalPBX on a Linux server, register two exte
 ---
 
 ## 02 · 🧭 Network design
-![Network design](https://img.shields.io/badge/NETWORK%20DESIGN-BE185D?style=for-the-badge)
+![Network design](https://img.shields.io/badge/NETWORK%20DESIGN-9F1239?style=for-the-badge&labelColor=4C0519)
 
 The server is a Debian 12 (Bookworm) 64-bit virtual machine running in Oracle VirtualBox on a Windows laptop. VitalPBX 4.5 runs on top of it, using Asterisk 20.21.0 as its telephony engine. The VM's network adapter is set to Bridged mode, which attaches the VM directly to the laptop's physical network adapter. The home router's DHCP server then gives the VM its own address on the same network as the laptop and phone.
 
@@ -54,7 +54,7 @@ The server is a Debian 12 (Bookworm) 64-bit virtual machine running in Oracle Vi
 ---
 
 ## 03 · 🛠️ Installation
-![Installation](https://img.shields.io/badge/DEBIAN%20THEN%20VITALPBX-F97316?style=for-the-badge)
+![Installation](https://img.shields.io/badge/DEBIAN%20THEN%20VITALPBX-BE123C?style=for-the-badge&labelColor=4C0519)
 
 The server was built in two stages: first a minimal Debian 12 system, then VitalPBX on top of it.
 
@@ -79,7 +79,7 @@ The script installs and configures VitalPBX and its dependencies, then reboots t
 ---
 
 ## 04 · ☎️ Extensions
-![Extensions](https://img.shields.io/badge/PJSIP%20EXTENSIONS-BE185D?style=for-the-badge)
+![Extensions](https://img.shields.io/badge/PJSIP%20EXTENSIONS-9F1239?style=for-the-badge&labelColor=4C0519)
 
 An extension is the internal number a phone or softphone registers as, so that other extensions can call it. Two extensions were created in the VitalPBX web interface, both using the PJSIP channel driver, which is Asterisk's current SIP stack and handles each registration as a separate "contact" on the extension.
 
@@ -93,7 +93,7 @@ Both softphones use the PBX address `192.168.18.142` as the server, the extensio
 ---
 
 ## 05 · 📸 Evidence
-![Evidence](https://img.shields.io/badge/SCREENSHOTS%20IN%20ORDER-F97316?style=for-the-badge)
+![Evidence](https://img.shields.io/badge/SCREENSHOTS%20IN%20ORDER-BE123C?style=for-the-badge&labelColor=4C0519)
 
 The screenshots follow the lab in order: the server, the two registered extensions, the call test, and the packet capture. All image files are in the `images/` folder.
 
@@ -186,7 +186,7 @@ A recording of the full call flow, from the idle registered state, through a cal
 ---
 
 ## 06 · 🛡️ Security: the VitalPBX firewall
-![Firewall](https://img.shields.io/badge/WHITELIST%20AND%20BLACKLIST-BE185D?style=for-the-badge)
+![Firewall](https://img.shields.io/badge/WHITELIST%20AND%20BLACKLIST-9F1239?style=for-the-badge&labelColor=4C0519)
 
 VitalPBX includes its own firewall with whitelist and blacklist handling for source IP addresses. This matters on a PBX because SIP servers are constantly probed and attacked from the internet, so the system blocks addresses that look abusive.
 
@@ -195,7 +195,7 @@ In this lab, the phone's address (`192.168.18.25`) had ended up in the firewall'
 ---
 
 ## 07 · 🔧 Troubleshooting matrix
-![Troubleshooting](https://img.shields.io/badge/PROBLEMS%20AND%20FIXES-F97316?style=for-the-badge)
+![Troubleshooting](https://img.shields.io/badge/PROBLEMS%20AND%20FIXES-BE123C?style=for-the-badge&labelColor=4C0519)
 
 | Symptom | Cause | Fix |
 |---|---|---|
@@ -228,7 +228,7 @@ A stale entry can be removed with `database del registrar/contact <key>`, using 
 ---
 
 ## 08 · 🧾 Scope and files
-![Scope](https://img.shields.io/badge/HONEST%20LIMITS-BE185D?style=for-the-badge)
+![Scope](https://img.shields.io/badge/HONEST%20LIMITS-9F1239?style=for-the-badge&labelColor=4C0519)
 
 This is a VoIP fundamentals lab on a home network. It covers a PBX install, PJSIP extensions, calls in both directions, firewall handling, and SIP and RTP analysis in Wireshark.
 
@@ -255,6 +255,6 @@ vitalpbx-voip-signaling/
 
 <div align="center">
 
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:F57C00,100:AD1457&height=180&section=footer&text=Built%20and%20tested%20by%20Mlungisi&fontSize=28&fontColor=ffffff&fontAlignY=58&desc=Network%20Engineer%20%7C%20Johannesburg%2C%20South%20Africa%20%7C%20VitalPBX%20VoIP%20Signaling%20Lab&descSize=14&descAlignY=78)
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:4C0519,50:881337,100:BE123C&height=180&section=footer&text=Built%20and%20tested%20by%20Mlungisi&fontSize=28&fontColor=ffffff&fontAlignY=58&desc=Network%20Engineer%20%7C%20Johannesburg%2C%20South%20Africa%20%7C%20VitalPBX%20VoIP%20Signaling%20&descSize=14&descAlignY=78)
 
 </div>
