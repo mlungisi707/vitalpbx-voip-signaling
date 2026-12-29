@@ -238,7 +238,6 @@ It does **not** cover:
 |---|---|
 | QoS / DSCP marking | Planned, but not completed. The setting was not found in the VitalPBX web interface during this lab. |
 | Voice VLAN | The lab runs on a flat home network. |
-| Outside SIP trunk | Only the two internal extensions were tested. |
 | Encrypted calls (TLS / SRTP) | Signaling used UDP and voice used plain RTP. |
 
 Files in this repository:
